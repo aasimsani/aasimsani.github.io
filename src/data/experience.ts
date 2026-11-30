@@ -15,13 +15,26 @@ export type Experience = {
 
 export const experience: Experience[] = [
   {
+    company: "Common Room",
+    logo: "/images/commonroom.webp",
+    link: "https://www.commonroom.io",
+    dates: "Nov 2026 – present",
+    role: "Senior Software Engineer",
+    tagline: "Buyer intelligence that turns intent into pipeline.",
+    stage: "sprouting",
+    mat: "bleed",
+    paragraphs: [
+      `Common Room is a revenue platform for go-to-market teams, now part of Zoom. It pulls signals from CRM, product usage, marketing and engagement into one context layer that identifies each buyer, then runs outreach, dialing and forecasting on top of it.`,
+    ],
+  },
+  {
     company: "Taxwire",
     logo: "/images/taxwire.webp",
     link: "https://taxwire.com",
-    dates: "Jan 2024 – present",
+    dates: "Jan 2024 – Nov 2026",
     role: "Founding Engineer (1st employee)",
     tagline: "Sales tax solved: monitor, register, calculate, file, and remit on autopilot.",
-    stage: "sprouting",
+    stage: "evergreen",
     mat: "bleed",
     paragraphs: [
       `After seven years in AI I wanted to build systems where speed and correctness both matter. Sales tax compliance needs both, because every transaction has to compute fast and every return has to be right.`,

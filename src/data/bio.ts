@@ -31,7 +31,7 @@ export const bio = {
     },
   ],
   // The note under every post, for readers who arrive from a shared link and don't know who wrote it.
-  author: "I’m Aasim Sani, the founding engineer at Taxwire. Before that I co-founded Orai and CopyCat.",
+  author: "I’m Aasim Sani, a senior software engineer at Common Room. Before that I was the founding engineer at Taxwire and co-founded Orai and CopyCat.",
   footer: {
     copyright: "Aasim Sani",
     socials: [
