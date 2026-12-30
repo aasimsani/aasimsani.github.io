@@ -17,7 +17,7 @@ export const projects: Project[] = [
     logo: "/images/pottery-stencil.svg",
     link: "/projects/pottery-stencil-maker/",
     linkLabel: "Try it in your browser",
-    github: "aasimsani/pottery-stencil-maker",
+    github: "aasimsani-labs/pottery-stencil-maker",
     paragraphs: [
       `This browser app designs underglaze stencils that fit a thrown piece. You measure the band that you want to paint on a mug, pot, vase, bowl, or plate rim. Then you layer patterns from open libraries or your own images onto the band, and you download an STL file that fits. Before you print, a print check flags plastic that is too thin, paint lines that would close up, and spans that would sag. Claude can look at the stencil and change it through a Model Context Protocol (MCP) server while you watch.`,
     ],
@@ -27,7 +27,7 @@ export const projects: Project[] = [
     logo: "/images/pottery-rib.svg",
     link: "/projects/pottery-rib-maker/",
     linkLabel: "Try it in your browser",
-    github: "aasimsani/pottery-rib-maker",
+    github: "aasimsani-labs/pottery-rib-maker",
     paragraphs: [
       `This browser app designs profile ribs to 3D print for the wheel. You draw the mug, pot, or bowl that you want to throw by dragging points, and the rib’s working edge becomes that pot’s wall. A height scale and a rim line run up the rib. The rib grows by your clay’s shrinkage, so the pot leaves the kiln at the size you drew. A 3D view shows the rib against the pot on the wheel, and a print plate view shows the STL file on the bed. Claude can look at the rib and change it through a Model Context Protocol (MCP) server while you watch.`,
     ],
@@ -37,7 +37,7 @@ export const projects: Project[] = [
     logo: "/images/pottery-roller.svg",
     link: "/projects/pottery-roller-maker/",
     linkLabel: "Try it in your browser",
-    github: "aasimsani/pottery-roller-maker",
+    github: "aasimsani-labs/pottery-roller-maker",
     paragraphs: [
       `This browser app designs texture and underglaze rollers to 3D print. You describe the pot, and the app sizes the roller so that a whole number of turns goes round it. The pattern then meets itself where you finish. Patterns come from the same libraries and layers as the stencil maker. A print check flags raised lines that are too thin to print and gaps that clay or underglaze would fill. Claude can look at the roller and change it through a Model Context Protocol (MCP) server while you watch.`,
     ],
@@ -45,12 +45,12 @@ export const projects: Project[] = [
   {
     title: "gwt: Git Worktree Manager",
     logoFallback: "terminal",
-    link: "https://github.com/aasimsani/gwt-zsh",
+    link: "https://github.com/aasimsani-labs/gwt-zsh",
     linkLabel: "See on GitHub",
-    github: "aasimsani/gwt-zsh",
+    github: "aasimsani-labs/gwt-zsh",
     githubExtra: {
       label: "PowerShell port",
-      href: "https://github.com/aasimsani/gwt-powershell",
+      href: "https://github.com/aasimsani-labs/gwt-powershell",
     },
     paragraphs: [
       `Stupidly simple git worktree management for ZSH (and PowerShell). Smart branch naming, interactive pruning, and automatic config copying so you can hop between parallel workstreams without losing your shell setup. Built because I kept losing track of half-finished branches and re-cloning repos to escape merge-conflict purgatory.`,
@@ -59,9 +59,9 @@ export const projects: Project[] = [
   {
     title: "MeowLearning",
     logo: "/images/meowlearning.webp",
-    link: "https://github.com/aasimsani/meow-learning",
+    link: "https://github.com/aasimsani-labs/meow-learning",
     linkLabel: "See on GitHub",
-    github: "aasimsani/meow-learning",
+    github: "aasimsani-labs/meow-learning",
     paragraphs: [
       `This is a pick-your-problem style guide I created to educate everyone, from my leadership team to my ML engineers on working with AI in production settings. This is the stuff you won’t learn in most ML/AI courses.`,
     ],
@@ -69,9 +69,9 @@ export const projects: Project[] = [
   {
     title: "Artificial Manga Panel Dataset",
     logo: "/images/ampd.webp",
-    link: "https://github.com/aasimsani/artificial_manga_panel_dataset",
+    link: "https://github.com/aasimsani-labs/artificial_manga_panel_dataset",
     linkLabel: "See on GitHub",
-    github: "aasimsani/artificial_manga_panel_dataset",
+    github: "aasimsani-labs/artificial_manga_panel_dataset",
     paragraphs: [
       `I love manga, but I can’t read Japanese, and Google Translate’s OCR + translation pipeline isn’t great with manga text. So I set out to build a speech-bubble detector to localize manga into English faster (which would also help official translators). There was no free, publicly available dataset to train it on, so I generated one.`,
     ],
@@ -79,9 +79,9 @@ export const projects: Project[] = [
   {
     title: "ML Project Template",
     logo: "/images/copycat.webp",
-    link: "https://github.com/aasimsani/ml_project_template",
+    link: "https://github.com/aasimsani-labs/ml_project_template",
     linkLabel: "See on GitHub",
-    github: "aasimsani/ml_project_template",
+    github: "aasimsani-labs/ml_project_template",
     paragraphs: [
       `An open-source template repository to kickstart new Machine Learning projects in a standardized way. Originally built for CopyCat’s ML team (saving ~2 hours per project), it works for any ML team that wants a repeatable starting point.`,
     ],
